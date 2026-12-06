@@ -4,7 +4,7 @@
 
 **Estudiante de 4.º de Ingeniería de Sistemas de Información** · Universidad CEU San Pablo, Madrid
 
-Me interesa entender cómo funciona un sistema de principio a fin —del código a la red— y construir soluciones fiables y bien documentadas.
+Me gusta saber cómo funcionan las cosas por dentro, ya sea trastear con Linux, diseñar una base de datos o programar una aplicación. Ahora mismo estoy metido en el mundo de los datos y la IA, y siempre que puedo acabo mezclando lo que aprendo con la Fórmula 1.
 
 `Desarrollo` `Bases de datos` `Sistemas y cloud` `IA`
 
