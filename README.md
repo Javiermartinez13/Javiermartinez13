@@ -97,6 +97,7 @@ Me gusta saber cómo funcionan las cosas por dentro, ya sea trastear con Linux, 
 
 | Proyecto | Qué demuestra | Tecnologías |
 |---|---|---|
+| [🏀 **ISO · El uno contra uno de la NBA**](https://javiermartinez13.github.io/iso-duelos/) · [código](https://github.com/Javiermartinez13/iso-duelos) | Web para comparar a dos jugadores de la NBA con datos reales: descarga y validación en Python, mapas de tiro en SVG, pruebas automáticas y publicación continua. | React · TypeScript · Python · Vitest · Pytest · GitHub Actions |
 | [🍳 **SABOREA**](https://github.com/victorinho09/Proyecto_Ingenieria_Software) | Recetario online con comunidad, hecho en un equipo de seis personas: registro, búsqueda y filtrado de recetas, comentarios y pruebas automáticas, como en un proyecto real. | Python · FastAPI · JavaScript · HTML · CSS · Pytest |
 | [🌐 **Sistemas Web I**](https://github.com/Javiermartinez13/Sistemas_WebI) | Diez prácticas progresivas de desarrollo web: del HTML semántico a servidores Node.js con scraping, login con Express y scripts de Tampermonkey. | JavaScript · Node.js · Express · jQuery · Bootstrap · Pug |
 | [🗄️ **Paddock-DB · Base de datos de F1**](https://github.com/Javiermartinez13/Paddock-DB) | Base de datos relacional de ocho tablas, de los requisitos al esquema físico, con claves foráneas, restricciones y consultas con joins, agregación, subconsultas y vistas. | SQL · SQLite · Modelo E-R |
